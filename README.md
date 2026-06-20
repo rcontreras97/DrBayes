@@ -94,7 +94,8 @@ double-robustness/calibration check (Bayes vs PA Bayes vs DR Bayes) and a reduce
 of Table I against the paper's published numbers.
 
 **Table I (WGAN-PSID simulation) — reproduced.** Drawing 185 treated + 2490 controls from
-the WGAN population (`psid_generated.feather`), reduced 30-replication runs match the paper's
+the WGAN population (`psid_generated.feather`, available in the authors' replication package
+at https://doi.org/10.5281/zenodo.14015435), reduced 30-replication runs match the paper's
 DR-Bayes row closely, including the trimmed sample size (`examples/simulation_table1.py`):
 
 | t    | mean n_trim (paper) | bias (paper)     | coverage (paper) | CI len (paper)  |
